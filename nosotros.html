@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Negroni | Nosotros</title>
+  <link rel="stylesheet" href="nosotros.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Leelawadee+UI&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-area">
+        <img src="img/logo.png" alt="Negroni Logo" class="logo" />
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html ">Promociones</a></li>
+          <li><a href="index.php">Menú</a></li>
+          <li><a href="nosotros.html "class="active">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+
+<button class="nav-toggle" aria-label="Abrir menú">☰</button>
+
+
+
+    </div>
+  </header>
+
+ <section class="hero-nosotros">
+      <div class="hero-overlay"></div>
+      <div class="hero-texto">
+        <h1>Sobre Nosotros</h1>
+        <p>
+          En <strong>Negroni</strong>, cada sabor tiene una historia.  
+          Nuestra pasión por la gastronomía se refleja en cada platillo,  
+          en cada sonrisa y en cada experiencia compartida.
+        </p>
+      </div>
+    </section>
+
+
+    <section class="parallax-section mision">
+  <div class="parallax-text">
+    <h2>Misión</h2>
+    <p>
+      Ofrecer experiencias gastronómicas únicas que combinen innovación,  
+      tradición y calidez, inspirando momentos memorables para nuestros clientes.
+    </p>
+  </div>
+</section>
+
+<section class="parallax-section vision">
+  <div class="parallax-text">
+    <h2>Visión</h2>
+    <p>
+      Ser un referente de excelencia culinaria y hospitalidad, expandiendo  
+      el espíritu de Negroni a nuevos rincones donde el sabor y la pasión se encuentren.
+    </p>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="valores">
+  <div class="valor">
+    <i class="fas fa-star icono-valor"></i>
+    <h3>Calidad</h3>
+    <p>Seleccionamos los mejores ingredientes para garantizar un sabor auténtico.</p>
+  </div>
+
+  <div class="valor">
+    <i class="fas fa-heart icono-valor"></i>
+    <h3>Pasión</h3>
+    <p>Cada detalle, desde la cocina hasta el servicio, está hecho con amor.</p>
+  </div>
+
+  <div class="valor">
+    <i class="fas fa-lightbulb icono-valor"></i>
+    <h3>Innovación</h3>
+    <p>Fusionamos lo tradicional con lo moderno, creando experiencias únicas.</p>
+  </div>
+</section>
+
+
+
+
+  
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>Enlaces Rápidos</h4>
+        <a href="index.html">Menú</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer-section">
+        <h4>Políticas</h4>
+        <a href="#">Política de Privacidad</a>
+       <a href="#">Términos y Condiciones</a>
+      </div>
+
+
+
+
+
+
+          <div class="footer-section siganos">
+    <div class="social-links">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/59174907803" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@eltiojhovani?_r=1&_t=ZM-91tEdjtEzrY" target="_blank">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/eltiojhovani" target="_blank">
+            <i class="fab fa-facebook"></i>
+        </a>
+    </div>
+</div>
+
+
+
+
+
+
+
+      </div>
+    </div>
+    <p class="copy">© 2025 Negroni — Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="java.js"></script>
+
+
+
+<script>
+    const toggle = document.querySelector('.nav-toggle');
+const nav = document.querySelector('.main-nav');
+
+toggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+});
+
+  </script>
+
+
+<script>
+function crearAnimacion(icono, color) {
+    const cantidad = 8; // cantidad de iconos que caerán
+
+    for (let i = 0; i < cantidad; i++) {
+        const elemento = document.createElement("i");
+        elemento.className = icono;
+        elemento.style.position = "fixed";
+        elemento.style.color = color;
+        elemento.style.fontSize = (Math.random() * 20 + 20) + "px";
+        elemento.style.left = Math.random() * window.innerWidth + "px";
+        elemento.style.top = "-50px";
+        elemento.style.opacity = "0.9";
+        elemento.style.animation = "caer 1.5s linear forwards";
+
+        document.body.appendChild(elemento);
+
+        setTimeout(() => elemento.remove(), 1500);
+    }
+}
+
+document.querySelector(".valor:nth-child(1)").addEventListener("click", () => {
+    crearAnimacion("fas fa-star", "#fffacd"); // estrellas doradas
+});
+
+document.querySelector(".valor:nth-child(2)").addEventListener("click", () => {
+    crearAnimacion("fas fa-heart", "#ff6b81"); // corazones rosados/rojos
+});
+
+document.querySelector(".valor:nth-child(3)").addEventListener("click", () => {
+    crearAnimacion("fas fa-lightbulb", "#f8e067"); // focos amarillos
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

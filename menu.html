@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Negroni | Helados y Waffles</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link href="https://fonts.googleapis.com/css2?family=Leelawadee+UI&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-area">
+        <img src="img/logo.png" alt="Negroni Logo" class="logo">
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html ">Promociones</a></li>
+          <li><a href="index.php"class="active">Menú</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <section class="menu-header">
+    <h1>Menú Negroni</h1>
+    <nav class="filter-nav">
+      <button class="filter-btn active" data-category="all">Todo</button>
+      <button class="filter-btn" data-category="cafes">Cafés</button>
+      <button class="filter-btn" data-category="helados">Helados</button>
+      <button class="filter-btn" data-category="waffles">Waffles</button>
+      <button class="filter-btn" data-category="bebidas">Jugos</button>
+    </nav>
+  </section>
+
+  <main class="menu-container">
+    <div class="menu-item" data-category="cafes">
+      <img src="img/cafe1.png" alt="Café Espresso">
+      <h3>Café Espresso</h3>
+    </div>
+    <div class="menu-item" data-category="cafes">
+      <img src="img/cafe2.png" alt="Café Latte">
+      <h3>Café Latte</h3>
+    </div>
+    <div class="menu-item" data-category="cafes">
+      <img src="img/cafe3.png" alt="Café Capuchino">
+      <h3>Capuchino</h3>
+    </div>
+    <div class="menu-item" data-category="cafes">
+      <img src="img/cafe4.png" alt="Mocaccino">
+      <h3>Mocaccino</h3>
+    </div>
+    <div class="menu-item" data-category="cafes">
+      <img src="img/cafe5.png" alt="Café Americano">
+      <h3>Americano</h3>
+    </div>
+
+    <div class="menu-item" data-category="helados">
+      <img src="img/helado1.png" alt="Helado de Chocolate">
+      <h3>Helado de Chocolate</h3>
+    </div>
+    <div class="menu-item" data-category="helados">
+      <img src="img/helado2.png" alt="Helado de Vainilla">
+      <h3>Helado de Vainilla</h3>
+    </div>
+    <div class="menu-item" data-category="helados">
+      <img src="img/helado3.png" alt="Helado de Fresa">
+      <h3>Helado de Fresa</h3>
+    </div>
+    <div class="menu-item" data-category="helados">
+      <img src="img/helado4.png" alt="Helado Mixto">
+      <h3>Helado Mixto</h3>
+    </div>
+    <div class="menu-item" data-category="helados">
+      <img src="img/helado5.png" alt="Helado Negroni">
+      <h3>Helado Negroni</h3>
+    </div>
+
+    <div class="menu-item" data-category="waffles">
+      <img src="img/1.png" alt="Waffle Clásico">
+      <h3>Waffle Clásico</h3>
+    </div>
+    <div class="menu-item" data-category="waffles">
+      <img src="img/1.png" alt="Waffle con Frutas">
+      <h3>Waffle con Frutas</h3>
+    </div>
+    <div class="menu-item" data-category="waffles">
+      <img src="img/1.png" alt="Waffle con Helado">
+      <h3>Waffle con Helado</h3>
+    </div>
+    <div class="menu-item" data-category="waffles">
+      <img src="img/1.png" alt="Waffle con Miel">
+      <h3>Waffle con Miel</h3>
+    </div>
+    <div class="menu-item" data-category="waffles">
+      <img src="img/1.png" alt="Waffle Choco">
+      <h3>Waffle Choco</h3>
+    </div>
+
+    <div class="menu-item" data-category="bebidas">
+      <img src="img/bebida1.png" alt="Smoothie de Mango">
+      <h3>Smoothie de Mango</h3>
+    </div>
+    <div class="menu-item" data-category="bebidas">
+      <img src="img/bebida2.png" alt="Limonada Frozen">
+      <h3>Limonada Frozen</h3>
+    </div>
+    <div class="menu-item" data-category="bebidas">
+      <img src="img/bebida3.png" alt="Chocolate Frío">
+      <h3>Chocolate Frío</h3>
+    </div>
+    <div class="menu-item" data-category="bebidas">
+      <img src="img/bebida4.png" alt="Café Frappé">
+      <h3>Café Frappé</h3>
+    </div>
+    <div class="menu-item" data-category="bebidas">
+      <img src="img/bebida5.png" alt="Té Helado">
+      <h3>Té Helado</h3>
+    </div>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc">Descripción del producto.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>Enlaces Rápidos</h4>
+        <a href="#">Menú</a>
+        <a href="#">Promociones</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Contacto</a>
+      </div>
+      <div class="footer-section">
+        <h4>Políticas</h4>
+        <a href="#">Política de Privacidad</a>
+    <a href="#">Términos y Condiciones</a>
+      </div>
+
+
+
+
+
+          <div class="footer-section siganos">
+    <div class="social-links">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/59174907803" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@eltiojhovani?_r=1&_t=ZM-91tEdjtEzrY" target="_blank">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/eltiojhovani" target="_blank">
+            <i class="fab fa-facebook"></i>
+        </a>
+    </div>
+</div>
+
+
+
+
+
+
+      </div>
+    </div>
+    <p class="copy">© 2025 Negroni — Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="java.js"></script>
+
+
+
+<script>
+    const toggle = document.querySelector('.nav-toggle');
+const nav = document.querySelector('.main-nav');
+
+toggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+});
+
+  </script>
+
+
+
+
+
+
+
+
+</body>
+</html>

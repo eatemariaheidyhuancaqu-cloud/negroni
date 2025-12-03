@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Negroni | Promociones</title>
+  <link rel="stylesheet" href="promociones.css">
+  <link href="https://fonts.googleapis.com/css2?family=Leelawadee+UI&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+</head>
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-area">
+        <img src="img/logo.png" alt="Negroni Logo" class="logo">
+      </div>
+      <nav class="main-nav">
+       <ul>
+          <li><a href="index.html "class="active">Promociones</a></li>
+          <li><a href="index.php">Menú</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+
+<button class="nav-toggle" aria-label="Abrir menú">☰</button>
+
+
+
+    </div>
+  </header>
+
+ <!-- CARRUSEL PROMOCIONES -->
+<section class="promo-carousel">
+  <div class="carousel-container">
+
+    <button class="carousel-btn left-btn sparkle-btn">&#10094;</button>
+
+    <div class="carousel-track">
+      <img src="img/banner1.png" class="carousel-img" alt="Promo 1">
+      <img src="img/banner2.png" class="carousel-img" alt="Promo 2">
+      <img src="img/banner3.png" class="carousel-img" alt="Promo 3">
+    </div>
+
+    <button class="carousel-btn right-btn sparkle-btn">&#10095;</button>
+
+  </div>
+</section>
+
+
+
+
+
+<section class="carouseel">
+  <div class="carouseel-track">
+    <div class="slide"><img src="img/texturas ´patronesss_Mesa de trabajo 1 copia 15.png" alt=""></div>
+    <div class="slide"><img src="img/texturas ´patronesss_Mesa de trabajo 1 copia 16.png" alt=""></div>
+    <div class="slide"><img src="img/texturas ´patronesss_Mesa de trabajo 1 copia 17.png" alt=""></div>
+
+    <div class="slide"><img src="img/texturas ´patronesss_Mesa de trabajo 1 copia 18.png" alt=""></div>
+    <div class="slide"><img src="img/texturas ´patronesss_Mesa de trabajo 1 copia 19.png" alt=""></div>
+    <div class="slide"><img src="img/texturas ´patronesss_Mesa de trabajo 1 copia 20.png" alt=""></div>
+  </div>
+</section>
+
+
+
+
+
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>Enlaces Rápidos</h4>
+        <a href="#">Menú</a>
+        <a href="#">Promociones</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Contacto</a>
+      </div>
+      <div class="footer-section">
+        <h4>Políticas</h4>
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Términos y Condiciones</a>
+      </div>
+
+
+
+
+
+
+          <div class="footer-section siganos">
+    <div class="social-links">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/59174907803" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@eltiojhovani?_r=1&_t=ZM-91tEdjtEzrY" target="_blank">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/eltiojhovani" target="_blank">
+            <i class="fab fa-facebook"></i>
+        </a>
+    </div>
+</div>
+
+
+
+
+
+
+
+      </div>
+    </div>
+    <p class="copy">© 2025 Negroni — Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="java.js"></script>
+
+
+<script>
+    const toggle = document.querySelector('.nav-toggle');
+const nav = document.querySelector('.main-nav');
+
+toggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+});
+
+  </script>
+
+
+
+<script>
+const track = document.querySelector(".carousel-track");
+const images = document.querySelectorAll(".carousel-img");
+
+const prevBtn = document.querySelector(".left-btn");
+const nextBtn = document.querySelector(".right-btn");
+
+let index = 0;
+
+function updateCarousel() {
+  track.style.transform = `translateX(-${index * 100}%)`;
+}
+
+nextBtn.addEventListener("click", () => {
+  index++;
+  if (index >= images.length) index = 0; // vuelve a la primera
+  updateCarousel();
+});
+
+prevBtn.addEventListener("click", () => {
+  index--;
+  if (index < 0) index = images.length - 1; // vuelve a la última
+  updateCarousel();
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</body>
+
+
+
+</html>

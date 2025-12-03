@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Negroni | Nosotros</title>
+  <link rel="stylesheet" href="contacto.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Leelawadee+UI&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   
+  </head>
+<body>
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-area">
+        <img src="img/logo.png" alt="Negroni Logo" class="logo" />
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html ">Promociones</a></li>
+          <li><a href="index.php">Menú</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html "class="active">Contacto</a></li>
+        </ul>
+      </nav>
+
+
+  <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+
+    </div>
+  </header>
+
+  <main class="about-container">
+
+    <section class="about-hero">
+      <div class="hero-content">
+        <h1>Conoce Nuestra Historia</h1>
+        <p>
+          En <strong>Negroni</strong>, creemos que cada sabor cuenta una historia. Desde nuestros comienzos,
+          hemos trabajado con pasión para ofrecer experiencias únicas que combinan calidad, calidez y creatividad.
+        </p>
+        <p>
+          Inspirados por la tradición italiana y el espíritu moderno, transformamos momentos simples en recuerdos
+          deliciosos. Cada platillo es una fusión de innovación y tradición, pensado para compartir y disfrutar.
+        </p>
+      </div>
+    </section>
+
+
+    <section class="mobile-contact">
+      <div class="map-area">
+        <h3>Encuéntranos aquí</h3>
+        <iframe
+    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3803.0!2d-68.1736851!3d-16.4951432!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915f9d5b123456%3A0xabcdef1234567890!2sEl+T%C3%ADo+Jhovani!5e0!3m2!1ses-419!2sbo!4v1700000000000!" 
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <div class="form-area">
+        <h3>Contáctanos</h3>
+        <form>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+          
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+
+        
+      
+        <a href="https://wa.me/59174907803" target="_blank" class="btn-fucsia">
+  Enviar WhatsApp
+</a>
+
+
+          <a> </a>
+        </form>
+      </div>
+    </section>
+
+
+<section class="schedule">
+  <div class="schedule-text">
+    <h3>Horarios de atención</h3>
+    <p>Lunes a Viernes: 9:00 AM – 9:00 PM</p>
+    <p>Sábado y Domingo: 10:00 AM – 8:00 PM</p>
+  </div>
+</section>
+
+
+
+
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>Enlaces Rápidos</h4>
+        <a href="index.html">Menú</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer-section">
+        <h4>Políticas</h4>
+        <a href="#">Política de Privacidad</a>
+           <a href="#">Términos y Condiciones</a>
+      </div>
+
+
+
+
+
+         <div class="footer-section siganos">
+    <div class="social-links">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/59174907803" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@eltiojhovani?_r=1&_t=ZM-91tEdjtEzrY" target="_blank">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/eltiojhovani" target="_blank">
+            <i class="fab fa-facebook"></i>
+        </a>
+    </div>
+</div>
+
+
+
+
+
+
+
+      </div>
+    </div>
+    <p class="copy">© 2025 Negroni — Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="java.js"></script>
+
+
+
+<script>
+    const toggle = document.querySelector('.nav-toggle');
+const nav = document.querySelector('.main-nav');
+
+toggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+});
+
+  </script>
+
+
+
+<!-- Botón flotante con icono de timbre -->
+<button class="bell-float-btn" id="btn-bell" aria-label="Timbre">
+  <i class="fas fa-bell"></i>
+</button>
+
+<!-- Audio cargado -->
+<audio id="bell-sound" src="img/campana-40773.mp3" preload="auto"></audio>
+
+<style>
+  .bell-float-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 100px; /* Un poco a la izquierda del botón helado */
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    background: #E4A84F;
+    color: white;
+    font-size: 28px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    z-index: 9999;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .bell-float-btn:hover {
+    transform: scale(1.15);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+  }
+</style>
+
+<script>
+  const btnBell = document.getElementById("btn-bell");
+  const bellSound = document.getElementById("bell-sound");
+
+  btnBell.addEventListener("click", () => {
+    bellSound.currentTime = 0; // Reinicia el sonido si se hace click varias veces
+    bellSound.play();
+  });
+</script>
+
+<!-- NO OLVIDES tener FontAwesome para el icono -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+
+
+
+<!-- BOTÓN FIJO DE HELADO -->
+<button class="ice-float-btn" id="btn-helado">
+    <i class="fas fa-ice-cream"></i>
+</button>
+
+
+
+
+<!-- CAPAS DEL EFECTO HELADO -->
+<div class="layer" id="layer1" style="background-image: url('img/primer.png');"></div>
+<div class="layer" id="layer2" style="background-image: url('img/medio.png');"></div>
+<div class="layer" id="layer3" style="background-image: url('img/casi.png'); background-position: bottom center;"></div>
+<div class="layer" id="layer4" style="background-image: url('img/ultima.png'); background-size: 100% 100%; background-position: center;"></div>
+
+
+
+
+
+
+
+
+
+<script>
+const btnIce = document.getElementById("btn-helado");
+
+btnIce.addEventListener("click", () => {
+
+    document.getElementById("layer1").classList.add("show");
+
+    setTimeout(() => {
+        document.getElementById("layer2").classList.add("show");
+    }, 500);
+
+    setTimeout(() => {
+        document.getElementById("layer3").classList.add("show");
+    }, 1000);
+
+    setTimeout(() => {
+        document.getElementById("layer4").classList.add("show");
+    }, 1500);
+
+    // Quitarlas después
+    setTimeout(() => {
+        document.querySelectorAll(".layer").forEach(l => l.classList.add("hide"));
+
+        // limpiar clases después para poder usarlo de nuevo
+        setTimeout(() => {
+            document.querySelectorAll(".layer").forEach(l => {
+                l.classList.remove("show", "hide");
+            });
+        }, 2000);
+
+    }, 3000);
+});
+</script>
+
+  
+</body>
+</html>
